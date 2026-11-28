@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Loan Application</title>
+  <link rel="stylesheet" href="stanbic.css">
+</head>
+<body>
+  <header><h1>Stanbic Bank Uganda</h1></header>
+  <nav><a href="stanbic.html">Loan Products</a><a href="stanbicloan.html">Personal Loan Application</a></nav>
+
+  <form>
+    <fieldset>
+      <legend>Personal Loan Application</legend>
+
+      <div class="field">
+        <label for="title">Title</label>
+        <select id="title"><option>Mr</option><option>Mrs</option><option>Ms</option><option>Dr</option></select>
+      </div>
+      <div class="field"><label for="first">First Name</label><input id="first" required></div>
+      <div class="field"><label for="last">Last Name</label><input id="last" required></div>
+      <div class="field"><label for="phone">Phone</label><input id="phone" type="tel" required></div>
+      <div class="field"><label for="email">Email</label><input id="email" type="email"></div>
+
+      <div class="field">
+        <label for="district">District</label>
+        <select id="district"><option>Kampala</option><option>Wakiso</option><option>Jinja</option><option>Mbarara</option><option>Gulu</option></select>
+      </div>
+      <div class="field">
+        <label for="salary">Monthly Salary (UGX)</label>
+        <input id="salary" type="number" min="300000" required>
+      </div>
+
+      <p style="background:#EAF3DE;color:#27500A;padding:8px">You appear eligible for this loan.</p>
+
+      <div class="field">
+        <label for="amount">Loan Amount Requested (UGX)</label>
+        <input id="amount" type="number" min="1">
+      </div>
+      <div class="field">
+        <label for="period">Repayment Period</label>
+        <select id="period"><option>12 months</option><option>24 months</option><option>36 months</option></select>
+      </div>
+      <div class="field">
+        <label for="purpose">Loan Purpose</label>
+        <select id="purpose"><option>School Fees</option><option>Medical</option><option>Home Improvement</option><option>Other</option></select>
+      </div>
+      <div class="field">
+        <label><input type="checkbox" required style="width:auto"> I confirm that the information provided is accurate.</label>
+      </div>
+      <button class="submit" type="submit">Submit Application</button>
+    </fieldset>
+  </form>
+</body>
+</html>

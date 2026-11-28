@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f4f6f8; color: #172638; margin: 0; }
+header { background: #003366; color: white; text-align: center; padding: 18px; }
+header img { height: 100px; vertical-align: middle; margin-right: 18px; }
+.notice { background: #FFB81C; color: #003366; font-weight: bold; padding: 14px; text-align: center; }
+main { max-width: 780px; margin: 25px auto; background: white; padding: 24px; }
+.toggle-row { display: flex; gap: 15px; margin-bottom: 20px; }
+.toggle { flex: 1; padding: 18px; background: #003366; color: white; text-align: center; border-radius: 6px; font-weight: bold; }
+fieldset { border: 1px solid #aaa; padding: 18px; }
+.field { margin: 12px 0; }
+label { display: block; margin-bottom: 5px; font-weight: bold; }
+input, select { padding: 9px; width: 100%; }
+.gender label { display: inline-block; margin-right: 18px; }
+button { background: #003366; color: white; border: 0; padding: 12px 28px; font-size: 16px; margin-top: 15px; }

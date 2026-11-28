@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #322; background: #FFFFF0; }
+nav { position: sticky; top: 0; background: #800020; color: white; padding: 10px 30px; display: flex; justify-content: space-between; align-items: center; z-index: 2; }
+nav img { height: 50px; }
+nav a { color: white; margin-left: 18px; text-decoration: none; }
+.hero { min-height: 500px; background: linear-gradient(#0006,#0006),url('hero-serena.jpg') center/cover; color: white; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.hero h1 { font-size: 42px; }
+.button { background: #C9A84C; color: #222; padding: 12px 20px; text-decoration: none; font-weight: bold; }
+main { padding: 25px; }
+.rooms { display: flex; flex-wrap: wrap; gap: 18px; }
+.room { flex: 1 1 22%; border: 1px solid #c9a84c; padding: 18px; min-width: 190px; }
+table { width: 100%; border-collapse: collapse; margin: 18px 0 35px; }
+th, td { border: 1px solid #777; padding: 11px; text-align: center; }
+th { background: #800020; color: white; }
+.yes { color: green; font-weight: bold; }
+.no { color: red; font-weight: bold; }

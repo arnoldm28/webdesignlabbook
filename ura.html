@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TIN Registration Portal</title>
+  <link rel="stylesheet" href="ura.css">
+</head>
+<body>
+  <header>
+    <img src="ura-logo.png" alt="URA logo">
+    <h1 style="display:inline-block">TIN Registration Portal</h1>
+  </header>
+
+  <div class="notice">Have your National ID ready before starting.</div>
+
+  <main>
+    <div class="toggle-row">
+      <div class="toggle">Individual Taxpayer</div>
+      <div class="toggle">Business Entity</div>
+    </div>
+
+    <form>
+      <fieldset>
+        <legend>Section A: Individual Taxpayer Details</legend>
+
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+
+        <div class="field">
+          <label for="nin">NIN</label>
+          <input id="nin" name="nin" type="text" required minlength="14" maxlength="14"
+                 pattern="[A-Z]{2}[A-Z0-9]{12}"
+                 title="Two capital letters followed by 12 capital letters or digits">
+        </div>
+
+        <div class="field">
+          <label for="dob">Date of Birth</label>
+          <input id="dob" name="dob" type="date">
+        </div>
+
+        <div class="field gender">
+          <span>Gender</span>
+          <label><input type="radio" name="gender" value="Male"> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+        </div>
+
+        <div class="field">
+          <label for="district">District</label>
+          <select id="district" name="district">
+            <option>Kampala</option><option>Wakiso</option><option>Jinja</option>
+            <option>Mbarara</option><option>Gulu</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email">
+        </div>
+
+        <div class="field">
+          <label for="idfile">Upload National ID</label>
+          <input id="idfile" name="idfile" type="file" accept=".jpg,.pdf">
+        </div>
+
+        <button type="submit">Next</button>
+      </fieldset>
+    </form>
+  </main>
+</body>
+</html>

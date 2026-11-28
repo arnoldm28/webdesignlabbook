@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; color: #222; }
+.banner { width: 100%; display: block; }
+header { text-align: center; padding: 15px; }
+.metadata { background: #EEEEEE; text-align: center; padding: 12px; margin: 10px 0 20px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #555; padding: 9px; text-align: center; }
+thead th { background: #173d2b; color: white; }
+tbody tr:nth-child(even) { background: #FFF8E4; }
+.pass { color: #176b32; font-weight: bold; }
+.fail { color: #a11; font-weight: bold; }
+tfoot { background: #e4e4e4; font-weight: bold; }

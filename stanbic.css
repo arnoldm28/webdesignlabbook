@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; color: #183047; }
+header { background: #002D62; color: white; padding: 18px 30px; }
+nav { background: #002D62; padding: 12px 30px; }
+nav a { color: white; margin-right: 22px; text-decoration: none; }
+.hero { height: 350px; background: linear-gradient(#0006,#0006),url('hero-bank.jpg') center/cover; display: grid; place-items: center; color: white; font-size: 32px; font-weight: bold; }
+main { padding: 25px; }
+.loans { display: flex; gap: 18px; }
+.loan { flex: 1; padding: 18px; border: 1px solid #ccc; }
+.loan a { display: inline-block; background: #002D62; color: white; padding: 10px; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+th, td { border: 1px solid #777; padding: 10px; }
+th { background: #002D62; color: white; }
+form { max-width: 760px; margin: 25px auto; }
+fieldset { padding: 22px; }
+.field { margin: 12px 0; }
+label { display: block; margin-bottom: 5px; }
+input, select { width: 100%; padding: 9px; }
+.submit { background: #002D62; color: #C9A63A; width: 100%; padding: 13px; border: 0; font-weight: bold; }

@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #183047; }
+header { display: flex; align-items: center; gap: 15px; padding: 12px 25px; }
+header img { max-width: 80px; }
+.banner { height: 300px; background: linear-gradient(#001b3b88,#001b3b88),url('survey-banner.jpg') center/cover; color: white; display: grid; place-items: center; }
+.banner h1 { background: #00214799; padding: 18px; }
+.steps { display: flex; justify-content: center; gap: 10px; padding: 20px; }
+.steps span { padding: 10px 15px; background: #e7edf2; }
+.steps .current { background: #D4AF37; font-weight: bold; }
+main { max-width: 850px; margin: 20px auto; padding: 20px; }
+fieldset { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding: 20px; }
+.form-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+input, select { width: 100%; padding: 9px; }
+.options label { display: inline-block; margin-right: 12px; }
